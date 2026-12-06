@@ -1,0 +1,161 @@
+html, body {
+       margin: 0;
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    background-image: url(background.jpg);
+    background-repeat: no-repeat;
+background-size: 100% 100% ;
+
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.main {
+    display: flex;
+    flex-direction: row;
+    width: 75%;
+    height: 84%;
+    background-color: rgb(233, 50, 50);
+}
+.left {
+    display: flex;
+    flex-direction: column;
+    width: 70%;
+    height: 100%;
+    background-color: rgb(0, 0, 0);
+}
+.name {
+    display: flex;
+    width: 750px;
+    height: 100px;
+    margin-top: 20px;
+    margin-left: 30px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 29px;
+    background-color: pink;
+    background-image: url(hell\ yeah.jpg);
+}
+.under {
+    display: flex;
+    width: 100%;
+    height: 85%;
+    flex-direction: row;
+    background-color: rgb(0, 0, 0);
+}
+.photo1{
+    display: flex;
+    width: 350px;
+    height: 83%;
+    background-color: rgb(0, 0, 0);
+    margin-top: 35px;
+    margin-left: 30px;
+    background-image: url(dirty\ seal.jpg);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+.oops {
+    display: flex;
+    width: 70%;
+    height: 100%;
+    background-color: rgb(0, 0, 0);
+    flex-direction: column;
+   align-items: center;
+}
+.text {
+    display: flex;
+    width: 83%;
+    height: 150px;
+    background-color: #958166;
+    margin-top: 35px;
+    font-size: 32px;
+    justify-content: center;
+    align-items: center;
+    text-align: justify;
+    background-image: url(hell\ yeah.jpg);
+    
+}
+.text text {
+    margin-left: 3px;
+}
+.woah {
+    display: flex;
+    width: 300px;
+    height: 150px;
+    background-color: rgb(0, 0, 0);
+    margin-top: 60px;
+}
+.um {
+    margin-top: -10px;
+    display: flex;
+    width: 300px;
+    height: 150px;
+    box-sizing: border-box;
+    font-size: 35px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    background-image: url(wash.jpg);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+
+    border: 5px solid rgb(223, 147, 216);
+    text-decoration: none;
+    color: black;
+
+    animation: blink 1.5s infinite;
+}
+
+@keyframes blink {
+    0%, 100% {
+        border-color: rgb(223, 147, 216);
+        box-shadow: 0 0 5px rgb(223, 147, 216);
+    }
+
+    50% {
+        border-color: transparent;
+        box-shadow: 0 0 20px rgb(223, 147, 216);
+    }
+}
+.photo2 {
+    display: flex;
+    margin-top: 30px;
+    background-color: rgb(0, 0, 0);
+    width: 600px;
+    height: 230px;
+    background-image: url(field.jpg);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+.right {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    flex-direction: column;
+}
+.seal {
+    display: flex;
+    width: 93%;
+    height: 300px;
+    background-color: blue;
+    background-image: url(hand.jpg);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    margin-top: 30px;
+    
+}
+.hey {
+    display: flex;
+    width: 93%;
+    height: 405px;
+    background-color: beige;
+    margin-top: 40px;
+    background-image: url(shoes.jpg);
+}
